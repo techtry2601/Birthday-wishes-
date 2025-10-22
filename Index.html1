@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎉 Special Video Page</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* Using a slightly more vibrant and contrasting gradient for better appeal */
+      background: linear-gradient(135deg, #f5576c, #f093fb); /* Pink to Purple */
+      font-family: 'Arial', sans-serif; /* Changed font to a common sans-serif for reliability */
+    }
+    video {
+      max-width: 90%;
+      max-height: 90%;
+      /* Added a subtle white border for contrast */
+      border: 5px solid white; 
+      border-radius: 20px;
+      /* Adjusted shadow for a modern lifted look */
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+    }
+  </style>
+</head>
+<body>
+  <video controls autoplay loop muted playsinline>
+    <source 
+      src="https://dl.dropboxusercontent.com/scl/fi/cffvb2fwqwyxfaf1ag7ky/Video.Guru_20251019_143632115.mp4?rlkey=th8zhgillmcp0e2gwd4nvc5fo&st=zl7mlpw4&dl=1" 
+      type="video/mp4" 
+    />
+    Your browser does not support video playback. Please try a different browser.
+  </video>
+</body>
+</html>
